@@ -1,0 +1,55 @@
+@reference "tailwindcss";
+
+body {
+  @apply m-0 grid min-h-dvh place-items-center bg-slate-50 font-sans text-base leading-relaxed text-slate-900;
+}
+
+body > main {
+  @apply box-border grid w-[calc(100%-2rem)] max-w-md min-w-0 justify-items-center gap-4 rounded-xl border border-solid border-slate-200 bg-white p-6 text-center wrap-anywhere;
+}
+
+main > h1 {
+  @apply m-0 text-2xl font-semibold;
+}
+
+main > p {
+  @apply m-0;
+}
+
+main > button,
+main > input {
+  font: inherit;
+}
+
+main > input[type="file"] {
+  @apply max-w-full;
+  field-sizing: content;
+}
+
+[role="status"][data-state="success"] {
+  color: #166534;
+}
+
+[role="status"][data-state="error"] {
+  color: #991b1b;
+}
+
+#details {
+  @apply m-0;
+}
+
+#details dt {
+  @apply text-sm font-semibold;
+}
+
+#details dd {
+  @apply mx-0 mb-2;
+}
+
+.demo-list {
+  @apply m-0 grid w-full list-none grid-cols-2 gap-3 p-0;
+}
+
+.demo-list a {
+  @apply block rounded-lg border border-solid border-slate-200 bg-slate-50 px-2 py-3 font-medium text-slate-900 no-underline hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-700;
+}
